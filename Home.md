@@ -117,5 +117,21 @@ deb http://10.13.55.114/ros/ubuntu/ trusty main
 sudo apt-get update
 sudo apt install ros-indigo-desktop-full
 
+sudo apt-cache show ros-indigo-desktop-full
+Package: ros-indigo-desktop-full
+Version: 1.1.6-0trusty-20180510-083730-0800
+Architecture: amd64
+Maintainer: Mikael Arguedas <mikael@osrfoundation.org>
+Installed-Size: 46
+Depends: ros-indigo-desktop, ros-indigo-perception, ros-indigo-simulators, ros-indigo-urdf-tutorial
+Priority: extra
+Section: misc
+Filename: pool/main/r/ros-indigo-desktop-full/ros-indigo-desktop-full_1.1.6-0trusty-20180510-083730-0800_amd64.deb
+Size: 1728
+SHA256: aea586e4d304221dcb337f891a68e0e7e814cab7455c60033c5c43e0bf1683d1
+SHA1: 954d65272486b1b0f568bed22086dc2dc9b433a7
+MD5sum: 94a4d6de9f5aa94ece296a88ce0de424
+Description: A metapackage to aggregate several packages.
+Description-md5: d7511528ee80295d51353b48b684f537
 
 
