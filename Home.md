@@ -114,6 +114,7 @@ cat /etc/apt/sources.list.d/ros-latest.list
 #deb http://mirrors.ustc.edu.cn/ros/ubuntu/ trusty main
 deb http://10.13.55.114/ros/ubuntu/ trusty main
 
+sudo apt-get update
 sudo apt install ros-indigo-desktop-full
 
 
