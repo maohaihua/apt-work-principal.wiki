@@ -75,7 +75,9 @@ deb-src http://mirrors.ustc.edu.cn/ubuntu/ trusty-proposed main restricted unive
 deb-src http://mirrors.ustc.edu.cn/ubuntu/ trusty-backports main restricted universe multiverse
 
 sudo chown -R apt-mirror:apt-mirror /data/ros_source/
+
 sudo chmod -R 777 /data/ros_source/
+
 sudo apt-mirror
     下载的实际文件位置:  /var/spool/apt-mirror/mirror
 
