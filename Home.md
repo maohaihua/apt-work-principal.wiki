@@ -103,3 +103,18 @@ deb-src http://192.168.1.10/ubuntu/ xenial-backports main restricted universe mu
 
 
 9:sudo apt-get update 
+
+
+apache2 server:
+sudo ln -s /mirror_data/ros_indigo/mirror/mirrors.ustc.edu.cn/ros /var/www/html/ros
+sudo apache2 start
+
+client:
+cat /etc/apt/sources.list.d/ros-latest.list 
+#deb http://mirrors.ustc.edu.cn/ros/ubuntu/ trusty main
+deb http://10.13.55.114/ros/ubuntu/ trusty main
+
+sudo apt install ros-indigo-desktop-full
+
+
+
