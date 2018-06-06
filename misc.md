@@ -8,3 +8,6 @@ sudo apt-get install package=version
 例如我要安装autoconf 2.50：
 sudo apt-get install autoconf=2.50
 
+sudo apt install ros-indigo-desktop-full=1.1.6-0trusty-20180510-083730-0800 -V
+sudo apt install ros-indigo-desktop-full=1.1.5-0trusty-20180317-114736-0800 -V
+
