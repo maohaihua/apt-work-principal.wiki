@@ -1,0 +1,1 @@
+apt-cache show ros-kinetic-desktop-full
