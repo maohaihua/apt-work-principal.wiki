@@ -1,0 +1,1 @@
+git clone http://10.15.4.103/root/env_manual.git
