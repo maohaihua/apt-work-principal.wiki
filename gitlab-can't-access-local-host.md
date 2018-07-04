@@ -19,3 +19,19 @@ PRIVATE-TOKEN就是用户设置里的访问令牌，权限要给
 
 
 https://gitlab.com/gitlab-org/omnibus-gitlab/issues/3307#note_64245578 这个是直接在gitab页面修改配置的方法，也是可以的
+
+
+
+
+
+
+
+jenkins gitlab webhook 403 anonymous is missing the Job/Build permission
+
+两步解决问题
+1. 系统管理 -> 插件管理 -> 安装插件gitlab hook
+这里写图片描述
+2. 系统管理 -> 系统设置 -> 去掉 Enable authentication for ‘/project’ end-point
+这里写图片描述
+
+问题解决！
