@@ -35,3 +35,10 @@ jenkins gitlab webhook 403 anonymous is missing the Job/Build permission
 这里写图片描述
 
 问题解决！
+
+1  gitlab webhook 403问题，一般描述为Error 403 anonymous is missing the Job/Build permission
+
+​解决方法： 
+a_ 安装插件： gitlab  /   gitlab hook  /  Build Authorization Token Root Plugin
+b_ 系统管理 -> configure global security -> 去掉 防止跨站点请求伪造  （可能）
+c_ 系统管理 -> 系统设置 ->  去掉 Enable authentication for '/project' end-point
