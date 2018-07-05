@@ -1,3 +1,9 @@
+http://wiki.ros.org/bloom
+new version :https://github.com/ros-infrastructure/bloom  
+https://github.com/ros-infrastructure/bloom.git
+
+
+
 1.安装bloom
 
  sudo apt-get install python-bloom
